@@ -4,7 +4,7 @@ absolufy-imports==0.3.1
     # via google-adk
 aiohappyeyeballs==2.6.1
     # via aiohttp
-aiohttp==3.12.15
+aiohttp==3.13.4
     # via
     #   video-gen (pyproject.toml)
     #   toolbox-core
@@ -48,7 +48,7 @@ click==8.2.1
     #   uvicorn
 cloudpickle==3.1.1
     # via google-cloud-aiplatform
-cryptography==45.0.7
+cryptography==46.0.7
     # via authlib
 decorator==5.2.1
     # via moviepy
@@ -229,7 +229,7 @@ jsonschema-specifications==2025.4.1
     # via jsonschema
 langchain==0.3.27
     # via video-gen (pyproject.toml)
-langchain-core==0.3.75
+langchain-core==1.2.28
     # via
     #   langchain
     #   langchain-text-splitters
@@ -291,7 +291,7 @@ packaging==25.0
     #   pytest
 pandas==2.3.2
     # via video-gen (pyproject.toml)
-pillow==11.3.0
+pillow==12.2.0
     # via
     #   imageio
     #   moviepy
